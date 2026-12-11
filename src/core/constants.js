@@ -113,7 +113,7 @@ export const BRAND = {
   full: 'MoA 모아',
   tagline: '金流管理與理財規劃',
 };
-export const APP_VERSION = '1.3.4'; // 必須與 sw.js 的 VERSION 一致（有自動化測試檢查）
+export const APP_VERSION = '1.3.5'; // 必須與 sw.js 的 VERSION 一致（有自動化測試檢查）
 
 export const DB_NAME = 'moa';
 export const DB_VERSION = 3; // v2（1.2.0）：預算每月獨立保存；v3（1.3.0）：新增信用卡回饋三個資料表（不更動既有資料）

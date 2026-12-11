@@ -305,7 +305,7 @@ input:focus, select:focus { outline: 2px solid var(--accent); outline-offset: 0;
 
 /* MoA 品牌 */
 .brand { display: flex; align-items: center; gap: 12px; }
-.brand-mark { flex: none; border-radius: 22%; display: block; }
+.brand-mark { flex: none; border-radius: 22%; display: block; aspect-ratio: 1 / 1; object-fit: contain; max-width: none; }
 .brand-name { font-size: 24px; font-weight: 700; letter-spacing: 0.02em; color: var(--accent-strong); line-height: 1.15; }
 .brand-ko { font-size: 15px; font-weight: 500; color: var(--muted); margin-left: 8px; letter-spacing: 0.08em; }
 .brand-tagline { font-size: 13px; color: var(--muted); }

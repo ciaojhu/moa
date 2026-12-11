@@ -8,7 +8,7 @@
 //    避免同一個頁面混用新舊 HTML、CSS、JS。
 // 4. 新版本啟用後才刪除舊版本快取。
 // 5. 讀取時只從「目前版本的快取」取檔，不在背景把新檔案寫進舊快取。
-const VERSION = '1.3.4';
+const VERSION = '1.3.5';
 const CACHE_PREFIX = 'moa-';
 const CACHE = `${CACHE_PREFIX}${VERSION}`;
 const ASSETS = [

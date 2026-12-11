@@ -1,10 +1,10 @@
 {
   "name": "moa",
-  "version": "1.3.4",
+  "version": "1.3.5",
   "description": "MoA 모아：金流管理與理財規劃 PWA",
   "scripts": {
     "test": "node --test tests/unit/*.test.js",
-    "test:e2e": "node tests/e2e/run.mjs && node tests/e2e/offline.mjs && node tests/e2e/phase1b.mjs && node tests/e2e/phase1c.mjs && node tests/e2e/phase1d.mjs && node tests/e2e/phase2.mjs && node tests/e2e/v131.mjs",
+    "test:e2e": "node tests/e2e/run.mjs && node tests/e2e/offline.mjs && node tests/e2e/phase1b.mjs && node tests/e2e/phase1c.mjs && node tests/e2e/phase1d.mjs && node tests/e2e/phase2.mjs && node tests/e2e/v131.mjs && node tests/e2e/v135.mjs",
     "serve": "python3 -m http.server 8080"
   },
   "author": "",
