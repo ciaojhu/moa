@@ -1,0 +1,19 @@
+{
+  "id": "./",
+  "name": "MoA 모아｜金流管理與理財規劃",
+  "short_name": "MoA",
+  "description": "MoA 모아：聚集、匯流、累積。看懂資金來去、分清個人品牌家庭、做好預算與儲蓄規劃。",
+  "lang": "zh-Hant-TW",
+  "start_url": "./index.html#overview",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#f5f0e8",
+  "theme_color": "#f5f0e8",
+  "icons": [
+    { "src": "icons/icon-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "icons/icon-512.png", "sizes": "512x512", "type": "image/png" },
+    { "src": "icons/icon-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" },
+    { "src": "icons/icon.svg", "sizes": "any", "type": "image/svg+xml" }
+  ]
+}
